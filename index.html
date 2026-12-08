@@ -149,6 +149,25 @@
   .faq-q { font-size: 17px; font-weight: 700; color: #ffffff; margin-bottom: 8px; }
   .faq-a { font-size: 15px; color: #9ca3af; line-height: 1.7; }
   @media (max-width: 768px) { .faq-section { padding: 48px 20px; } }
+  .hero-h1 { font-family: 'Anton', sans-serif; font-size: clamp(40px, 10vw, 68px); line-height: 1.02; color: #ffffff; text-transform: uppercase; letter-spacing: 1px; margin: 4px 0 14px; font-weight: 400; }
+  .hero-h1 span { color: #BE302C; }
+  .hero-sub { font-size: 18px; color: #d1d5db; font-weight: 600; line-height: 1.5; margin: 0 auto 22px; max-width: 520px; }
+  .cd-time { font-variant-numeric: tabular-nums; }
+  .proof-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; max-width: 760px; margin: 8px auto 10px; }
+  .proof-strip img { width: 100%; border-radius: 6px; display: block; }
+  .proof-cap { font-size: 13px; color: #9ca3af; margin-bottom: 40px; }
+  .proof-cap a { color: #ffffff; font-weight: 700; }
+  .sticky-cta { display: none; }
+  @media (max-width: 768px) {
+    .logo-wrap img { max-width: 280px; }
+    .marquee-img { height: 70px; }
+    .proof-strip { grid-template-columns: repeat(2, 1fr); }
+    .proof-strip img:nth-child(3) { display: none; }
+    .sticky-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(0,0,0,0.92); border-top: 1px solid #1f1f1f; transform: translateY(110%); transition: transform 0.25s; }
+    .sticky-cta.show { transform: translateY(0); }
+    .sticky-cta a { display: block; background: #16A34A; color: #fff; text-align: center; text-decoration: none; font-weight: 900; letter-spacing: 1.2px; font-size: 15px; padding: 15px 10px; border-radius: 6px; }
+    body { padding-bottom: 76px; }
+  }
 </style>
 </head>
 <body>
@@ -174,22 +193,23 @@
   </div>
 </div>
 <div class="hero">
-  <p class="tagline"><strong>You already know what you need to do. You've known for years.</strong><br>The problem isn't that you don't know. It's that every plan you've tried has been built for someone else's life NOT yours.<br><br><strong style="color:#BE302C; font-size: 22px; letter-spacing: 1px;">8 WEEKS. REAL STRUCTURE. NO BULLSHIT.</strong></p>
+  <h1 class="hero-h1">Lose the gut.<br><span>Keep your life.</span></h1>
+  <p class="hero-sub">8 weeks. Built around your job, your kids and your weekends.</p>
+  <div style="height:8px"></div>
 
   <div class="urgency-bar">
     <span class="urgency-dot"></span>
-    SPACES OPEN MON 14 DECEMBER — WE START MON 4TH JANUARY
+    <span id="cd" data-target="2026-12-14T08:00:00Z" data-label="SPACES OPEN IN" data-done="SPACES ARE OPEN">SPACES OPEN MON 14 DECEMBER — WE START MON 4TH JANUARY</span>
   </div>
 
   <div class="buy-box">
     <span class="buy-title">THE STRONG DAD RESET 3</span>
     <h3 class="buy-headline">GET ON THE PRIORITY LIST</h3>
-    <p class="buy-sub" style="color:#e5e7eb; margin-bottom:20px;">Spaces open Monday 14 December. We start Monday 4th January. The priority list hears first, so get on it now. Don't walk into the new year starting from scratch again.</p>
-    <p class="buy-sub" style="color:#ffffff;margin-bottom:14px;"><strong>Early bird £97</strong> (full price £147) &nbsp;·&nbsp; <strong>Couples £147</strong> (full price £222)<br>Early bird ends midnight Thursday 17 December. Doors close midnight Friday 1 January.</p>
-    <p class="buy-sub" style="color:#9ca3af;">The priority list gets first access, <strong style="color:#ffffff;">before I post a single thing on Instagram</strong>. Spaces are limited. When they're gone, they're gone.</p>
+    <p class="buy-sub" style="color:#e5e7eb;margin-bottom:8px;">Spaces open Monday 14 December. The list hears first.</p>
+    <p class="buy-sub" style="color:#9ca3af;margin-bottom:0;"><strong style="color:#fff;">Early bird £97</strong> &nbsp;·&nbsp; Couples £147</p>
   </div>
 
-  <div class="form-box" style="background: #0f0f0f; border: 1px solid #2a2a2a; border-radius: 10px; padding: 28px 24px; margin: 0 auto 16px; max-width: 620px; text-align: left;">
+  <div class="form-box" id="join" style="background: #0f0f0f; border: 1px solid #2a2a2a; border-radius: 10px; padding: 28px 24px; margin: 0 auto 16px; max-width: 620px; text-align: left;">
     <form
       id="waitlist-form-1"
       action="https://lookgoodfitness.us5.list-manage.com/subscribe/post?u=9d11a72a3736b1f1dd92fdfc9&amp;id=b895da0481&amp;f_id=003f8ce3f0"
@@ -219,16 +239,20 @@
       <p style="font-size: 15px; color: #9ca3af; line-height: 1.6;">You'll be first to know when Cohort 3 opens brother. Keep an eye on your inbox.</p>
     </div>
   </div>
+  <div class="proof-strip">
+    <img src="1.png" alt="Strong Dad Reset result">
+    <img src="2.png" alt="Strong Dad Reset result">
+    <img src="3.png" alt="Strong Dad Reset result">
+  </div>
+  <p class="proof-cap">Real Reset results. 8 weeks. <a href="#results">See them all</a></p>
 
-   <div class="pain-points">
+
+     <div class="pain-points">
     <div class="pain-point"><span class="dot"></span>You skip breakfast, smash a load of caffeine and wonder why you've got fuck all left in the tank by 6pm - the gym session you skipped tonight was lost at 7am, NOT 6pm</div>
-    <div class="pain-point"><span class="dot"></span>You get in from work, sit down, and the back-and-forth starts in your head - shall I go or not and you already know how it ends before it's even started</div>
     <div class="pain-point"><span class="dot"></span>You tell yourself "I'll start Monday" and you mean it every single time yet you've just said it about fifty times and it's never once been fucking true</div>
-    <div class="pain-point"><span class="dot"></span>You've already told yourself you'll "sort it in January". You said that last year too. And the year before.</div>
     <div class="pain-point"><span class="dot"></span>Your mates say "just come out for one" on a Friday - that's the lie right there brother and by Sunday night you're in bed telling yourself this will be the last time. Bullshit. It won't!</div>
     <div class="pain-point"><span class="dot"></span>You show up for your kids at the weekend but you're slumped on the sofa not out in the garden with them</div>
     <div class="pain-point"><span class="dot"></span>You pick the looser top on purpose so it doesn't cling to your fat and you've done it so many times you don't even clock it anymore</div>
-    <div class="pain-point"><span class="dot"></span>You feel like you've failed even though nobody outside your own head would actually call it that</div>
   </div>
 
   <div class="not-for-you">
@@ -251,7 +275,7 @@
 
 <div class="divider"></div>
 
-<div class="results-section">
+<div class="results-section" id="results">
   <div class="results-inner">
     <span class="section-label">THE PROOF</span>
     <h2 class="section-title">Real people. Real results.</h2>
@@ -457,6 +481,32 @@
       halfWidth = track.scrollWidth / 2;
       requestAnimationFrame(step);
     });
+  })();
+</script>
+
+
+<div class="sticky-cta" id="sticky-cta"><a href="#join">GET ON THE PRIORITY LIST</a></div>
+
+<script>
+  (function(){
+    var el = document.getElementById('cd'); if (!el) return;
+    var t = Date.parse(el.dataset.target), label = el.dataset.label, done = el.dataset.done;
+    function pad(n){ return (n<10?'0':'')+n; }
+    function tick(){
+      var ms = t - Date.now();
+      if (ms <= 0) { el.textContent = done; return; }
+      var d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5), m = Math.floor(ms%36e5/6e4), s = Math.floor(ms%6e4/1e3);
+      el.innerHTML = label + ' <span class="cd-time">' + (d ? d + 'D ' : '') + pad(h) + 'H ' + pad(m) + 'M ' + pad(s) + 'S</span>';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  (function(){
+    var bar = document.getElementById('sticky-cta'); if (!bar) return;
+    var target = document.getElementById('buy') || document.getElementById('join'), inView = false;
+    if (target && 'IntersectionObserver' in window) { new IntersectionObserver(function(e){ inView = e[0].isIntersecting; upd(); }).observe(target); }
+    function upd(){ bar.classList.toggle('show', window.scrollY > 600 && !inView); }
+    window.addEventListener('scroll', upd, {passive:true}); upd();
   })();
 </script>
 
